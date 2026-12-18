@@ -4,7 +4,7 @@
 #include <stddef.h>
 
 #define SECRET_KEY 0x5A
-
+//
 struct User {
     char username[50];
     char password[120];
