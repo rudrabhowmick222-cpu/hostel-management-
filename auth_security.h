@@ -3,6 +3,7 @@
 
 #include <stddef.h>
 
+
 #define SECRET_KEY 0x5A
 //
 struct User {
